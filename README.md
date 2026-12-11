@@ -29,6 +29,10 @@ This project demonstrates how to perform a token swap on the Solana blockchain u
 
 Find the full [guide on the Chainstack Developer Portal](https://docs.chainstack.com/docs/solana-how-to-perform-token-swaps-using-the-raydium-sdk?utm_source=github&utm_medium=referral&utm_campaign=raydium-sdk-swap-example-typescript).
 
+> **Also by Chainstack**
+> - [**pumpfun-bonkfun-bot**](https://github.com/chainstacklabs/pumpfun-bonkfun-bot) — Solana trading and sniping bot for pump.fun and Raydium LaunchLab, following graduated coins into Raydium CPMM.
+> - [**pumpfun-cli**](https://github.com/chainstacklabs/pumpfun-cli) — CLI for trading pump.fun and Raydium LaunchLab coins from the terminal.
+
 > Shoutout to [precious-void](https://github.com/precious-void) for the the [base code](https://github.com/precious-void/raydium-swap) used for this project!
 
 ## Features
